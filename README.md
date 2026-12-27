@@ -2,7 +2,7 @@
 
 **[下载 Windows 一键安装器 ↓](https://github.com/kchu42754-cmyk/L4D2-Infinity-Gauntlet/releases/latest/download/cg_gauntlet_audio_setup.exe)**　·　[查看发布记录和校验值](https://github.com/kchu42754-cmyk/L4D2-Infinity-Gauntlet/releases/latest)
 
-配合 Steam 创意工坊的**无限手套（替换警棍）**使用。主包提供模型、动作和基础音效，安装器补齐检视、六石归位、响指等 16 段声音。音频库不依赖单张地图的声音表。
+配合 Steam 创意工坊的「无限手套（替换警棍）」使用。主包提供模型、动作和基础音效，安装器补齐检视、六石归位、响指等 16 段声音。音频库不依赖单张地图的声音表。
 
 ## 第一次安装
 
@@ -29,6 +29,6 @@
 
 - 当前安装器未做数字签名。可对照[发布文件的 SHA-256](https://github.com/kchu42754-cmyk/L4D2-Infinity-Gauntlet/releases/latest/download/SHA256SUMS.txt) 核对下载内容。
 - 想自己安装，可用[手动安装包](https://github.com/kchu42754-cmyk/L4D2-Infinity-Gauntlet/releases/latest/download/cg_gauntlet_audio.zip)，内含安装说明。两种方式任选一种。
-- 想检查或编译程序，请查看 [C# 源码](installer/)。在有 .NET Framework 4.8 的 Windows 上运行 `installer/build.cmd` 即可构建。
+- 想检查或编译程序，请查看 [C# 源码](https://github.com/kchu42754-cmyk/L4D2-Infinity-Gauntlet/tree/main/installer)。在有 .NET Framework 4.8 的 Windows 上运行 `installer/build.cmd` 即可构建。
 
 手套主包与封面素材仅限非商业使用。详见[素材来源与署名](installer/credits.txt)及 [Hevko 许可](installer/license_hevko.txt)。
