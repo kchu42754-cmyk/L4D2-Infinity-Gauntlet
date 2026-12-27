@@ -1,0 +1,1 @@
+namespace Gauntlet { internal static class Build { public const string Hash="D999D7EE8FCF312EE73B4841C47C60FF4BA7AF5598C01BEE502DFD6370560BE2"; } }
